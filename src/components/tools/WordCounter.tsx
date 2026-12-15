@@ -1,3 +1,4 @@
+
 import {Clock, RotateCcw} from 'lucide-react';
 import {useEffect, useMemo, useState} from 'react';
 import type {HandoffPayload} from '../../types/toolkit';
@@ -37,10 +38,14 @@ export function WordCounter({handoff}: WordCounterProps) {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div className="space-y-2">
-          <h2 className="font-display text-2xl font-bold text-[#0B1F3B]">Word Counter</h2>
+          <h2 className="font-display text-2xl font-bold text-[#0B1F3B]">
+            Free Online Word Counter & Script Analyzer
+          </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-            Paste your narration draft to measure word count, estimated voiceover runtime, Shorts
-            length fit, and long sentences that may feel breathless when spoken aloud.
+            Count words and characters in your YouTube script, estimate voiceover
+            recording time, and identify long sentences that may be difficult to
+            speak naturally. This free online word counter updates as you type
+            and helps creators plan both long-form videos and YouTube Shorts.
           </p>
         </div>
 
@@ -64,7 +69,6 @@ export function WordCounter({handoff}: WordCounterProps) {
         </div>
       </div>
 
-      {/* Live metric strip */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <div className="rounded-xl border border-slate-200 bg-white p-4">
           <p className="text-xs font-medium text-slate-500">Total Words</p>
@@ -109,7 +113,6 @@ export function WordCounter({handoff}: WordCounterProps) {
         </div>
       </div>
 
-      {/* Pace selector & Editor */}
       <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-6 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-xs font-semibold text-[#0B1F3B]">
@@ -152,11 +155,14 @@ export function WordCounter({handoff}: WordCounterProps) {
 
         <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
           <CopyButton text={text} label="Copy Script Text" disabled={!text.trim()} />
-          <CopyButton text={statsSummary} label="Copy Stats Summary" disabled={analysis.wordCount === 0} />
+          <CopyButton
+            text={statsSummary}
+            label="Copy Stats Summary"
+            disabled={analysis.wordCount === 0}
+          />
         </div>
       </div>
 
-      {/* Long sentence readability helper */}
       {analysis.wordCount > 0 && (
         <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
           <h3 className="font-display text-sm font-bold text-[#0B1F3B]">
@@ -189,6 +195,177 @@ export function WordCounter({handoff}: WordCounterProps) {
       )}
 
       <ToolDisclaimer message="Voiceover runtime estimates assume steady narration without long visual pauses; always do one quick timed read-through before recording." />
+
+      <section className="space-y-4 border-t border-slate-200 pt-6">
+        <div className="space-y-2">
+          <h2 className="font-display text-xl font-bold text-[#0B1F3B]">
+            How to Count Words and Estimate YouTube Script Length
+          </h2>
+          <p className="text-sm leading-relaxed text-slate-600">
+            A word counter helps writers and video creators measure the length of
+            their content before publishing or recording. For YouTube creators,
+            checking word count and estimated speaking time makes it easier to
+            plan narration, video duration and captions.
+          </p>
+        </div>
+
+        <ol className="list-decimal pl-5 space-y-2 text-sm leading-relaxed text-slate-600">
+          <li>Paste your script or narration into the text box.</li>
+          <li>Check the live word count and character totals.</li>
+          <li>Select a speaking pace to estimate your voiceover runtime.</li>
+          <li>Review the long sentence section to find potentially difficult lines.</li>
+          <li>Copy your script or statistics when you are ready.</li>
+        </ol>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-base font-bold text-[#0B1F3B]">
+            What Is WPM in Voiceover Recording?
+          </h3>
+          <p className="text-sm leading-relaxed text-slate-600">
+            WPM means words per minute. It describes how many words a speaker
+            reads or speaks in one minute. The right pace depends on the topic,
+            delivery style, audience and amount of pauses in the recording.
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm leading-relaxed text-slate-600">
+            <li><strong>125 WPM:</strong> A slower, calm delivery for detailed explanations.</li>
+            <li><strong>145 WPM:</strong> A conversational pace for general narration.</li>
+            <li><strong>170 WPM:</strong> A brisk pace that may suit energetic short-form content.</li>
+          </ul>
+          <p className="text-sm leading-relaxed text-slate-600">
+            These are planning estimates, not fixed speaking rules. Your actual
+            recording time may change with pauses, emphasis and editing.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-base font-bold text-[#0B1F3B]">
+            Why Check Script Readability Before Recording?
+          </h3>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm leading-relaxed text-slate-600">
+            <li>Shorter sentences can make voiceovers easier to deliver naturally.</li>
+            <li>Clear wording can improve the readability of on-screen captions.</li>
+            <li>Runtime estimates help plan video structure and editing time.</li>
+            <li>Word and character counts help review scripts before production.</li>
+            <li>Reading your script aloud is still important before recording.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="space-y-4 border-t border-slate-200 pt-6">
+        <h2 className="font-display text-xl font-bold text-[#0B1F3B]">
+          Frequently Asked Questions
+        </h2>
+
+        <div className="space-y-4">
+          <div className="space-y-1">
+            <h3 className="text-sm font-bold text-[#0B1F3B]">
+              1. Is this online word counter free?
+            </h3>
+            <p className="text-sm leading-relaxed text-slate-600">
+              Yes. You can count words, check characters, estimate voiceover
+              duration and review long sentences without creating an account.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h3 className="text-sm font-bold text-[#0B1F3B]">
+              2. How do I calculate voiceover recording time?
+            </h3>
+            <p className="text-sm leading-relaxed text-slate-600">
+              Divide the total number of words by your speaking speed in words
+              per minute. For example, 290 words at 145 WPM takes approximately
+              two minutes before extra pauses or editing.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h3 className="text-sm font-bold text-[#0B1F3B]">
+              3. What is a good speaking speed for YouTube videos?
+            </h3>
+            <p className="text-sm leading-relaxed text-slate-600">
+              It depends on the subject and delivery style. This tool offers
+              125, 145 and 170 WPM as planning options. Test your own narration
+              to find a pace that sounds clear and natural.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h3 className="text-sm font-bold text-[#0B1F3B]">
+              4. Can I use this tool for YouTube Shorts scripts?
+            </h3>
+            <p className="text-sm leading-relaxed text-slate-600">
+              Yes. Paste your Shorts script and check its estimated runtime.
+              The tool indicates when the estimate is under 60 seconds, but
+              actual duration depends on speaking speed and pauses.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h3 className="text-sm font-bold text-[#0B1F3B]">
+              5. Does the word counter save my script?
+            </h3>
+            <p className="text-sm leading-relaxed text-slate-600">
+              This tool does not save your script as a permanent project.
+              Copy your text if you want to keep a separate backup.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="space-y-3 border-t border-slate-200 pt-6">
+        <h2 className="font-display text-xl font-bold text-[#0B1F3B]">
+          Explore More Free YouTube Creator Tools
+        </h2>
+        <p className="text-sm text-slate-600 leading-relaxed">
+          Use these free tools to plan ideas, write scripts and prepare your
+          videos for publishing.
+        </p>
+
+        <ul className="list-disc pl-5 space-y-2 text-sm">
+          <li>
+            <a href="/tools/video-idea-generator" className="font-semibold text-[#0E7490] hover:underline">
+              Video Idea Generator
+            </a>
+            <span className="text-slate-600"> — Discover ideas for your next video.</span>
+          </li>
+          <li>
+            <a href="/tools/niche-explorer" className="font-semibold text-[#0E7490] hover:underline">
+              Niche Explorer
+            </a>
+            <span className="text-slate-600"> — Explore YouTube niches and topics.</span>
+          </li>
+          <li>
+            <a href="/tools/youtube-title-generator" className="font-semibold text-[#0E7490] hover:underline">
+              YouTube Title Generator
+            </a>
+            <span className="text-slate-600"> — Generate video title ideas.</span>
+          </li>
+          <li>
+            <a href="/tools/video-outline-maker" className="font-semibold text-[#0E7490] hover:underline">
+              Video Outline Maker
+            </a>
+            <span className="text-slate-600"> — Organize your script structure.</span>
+          </li>
+          <li>
+            <a href="/tools/hook-generator" className="font-semibold text-[#0E7490] hover:underline">
+              Hook Generator
+            </a>
+            <span className="text-slate-600"> — Create engaging video openings.</span>
+          </li>
+          <li>
+            <a href="/tools/description-formatter" className="font-semibold text-[#0E7490] hover:underline">
+              Description Formatter
+            </a>
+            <span className="text-slate-600"> — Format descriptions and chapters.</span>
+          </li>
+          <li>
+            <a href="/tools/production-planner" className="font-semibold text-[#0E7490] hover:underline">
+              Production Planner
+            </a>
+            <span className="text-slate-600"> — Track video production tasks.</span>
+          </li>
+        </ul>
+      </section>
     </div>
   );
 }
