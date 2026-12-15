@@ -247,6 +247,136 @@ export function YouTubeTitleGenerator({
           </div>
         </div>
       )}
+
+      {/* SEO content */}
+      <section className="mt-10 border-t border-slate-200 pt-8 space-y-5">
+        <div className="space-y-3">
+          <h2 className="font-display text-2xl font-bold text-[#0B1F3B]">
+            Free YouTube Title Generator
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            A clear video title helps viewers understand what your YouTube video offers. This free
+            YouTube title generator helps creators brainstorm readable title ideas for tutorials,
+            educational videos, explainers, list videos, comparisons, and faceless YouTube content.
+            Enter your main topic, add an optional viewer benefit or keyword, and choose a title
+            structure to generate suggestions for your next video.
+          </p>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Each suggestion includes a character count so you can review its length on smaller
+            screens. Use the ideas as starting points, then make sure the final title accurately
+            represents your video. A useful title should be specific, understandable, and relevant
+            to the content rather than relying on misleading promises.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            How to use the YouTube title maker
+          </h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li>Enter the main topic or subject of your YouTube video.</li>
+            <li>Add a viewer outcome if your video offers a specific practical benefit.</li>
+            <li>Enter an optional focus keyword or label to guide the title ideas.</li>
+            <li>Choose a structure such as how-to, curiosity, list, or comparison.</li>
+            <li>Generate suggestions, check their character counts, and copy the most relevant options.</li>
+          </ol>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Tips for writing better YouTube titles
+          </h3>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Put the main subject near the beginning when it reads naturally. Use specific words
+            that tell viewers what they will learn or discover. Keep the wording concise, avoid
+            unnecessary repetition, and include relevant search phrases without keyword stuffing.
+            Compare alternative title structures and choose one that matches the actual video.
+          </p>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            There is no guaranteed character limit that prevents every title from being shortened
+            across all devices and placements. The 60-character indicator is a practical writing
+            guide, not a promise about how YouTube will display a title.
+          </p>
+        </div>
+
+        <div className="space-y-3">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Frequently asked questions
+          </h3>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              Is this YouTube title generator free?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Yes. You can generate and copy title suggestions with this free browser-based tool
+              without creating an account.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              How long should a YouTube title be?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Concise titles are often easier to scan. This tool highlights suggestions at or below
+              60 characters as a practical mobile readability guide, but actual display can vary.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              Do keywords help YouTube titles?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Relevant keywords can help describe a video's subject clearly. Use them naturally
+              and prioritize an accurate, useful title for viewers.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              Can a title generator guarantee more views?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              No. A title generator provides brainstorming ideas, not guaranteed clicks, views,
+              subscribers, or earnings. Results depend on the video, audience, topic, and many
+              other factors.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              What should I do after choosing a title?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Write an engaging opening hook, prepare an outline, and create a video that delivers
+              what the title promises. Review your title against the finished content before
+              publishing.
+            </p>
+          </div>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Continue creating with free tools
+          </h3>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+            <a href="/tools/video-idea-generator" className="text-[#0E7490] hover:underline">
+              Video Idea Generator
+            </a>
+            <a href="/tools/niche-explorer" className="text-[#0E7490] hover:underline">
+              Niche Explorer
+            </a>
+            <a href="/tools/hook-generator" className="text-[#0E7490] hover:underline">
+              Hook Generator
+            </a>
+            <a href="/tools/video-outline-maker" className="text-[#0E7490] hover:underline">
+              Video Outline Maker
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
