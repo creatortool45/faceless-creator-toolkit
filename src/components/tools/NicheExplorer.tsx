@@ -303,6 +303,137 @@ export function NicheExplorer({onHandoffToTool}: NicheExplorerProps) {
           ))}
         </div>
       )}
+
+      {/* SEO content */}
+      <section className="mt-10 border-t border-slate-200 pt-8 space-y-5">
+        <div className="space-y-3">
+          <h2 className="font-display text-2xl font-bold text-[#0B1F3B]">
+            Free Faceless YouTube Niche Explorer
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Choosing the right topic is an important first step when starting a faceless YouTube
+            channel. This free faceless YouTube niche explorer helps you compare channel ideas,
+            explore production styles, and find beginner-friendly topics. Browse niches across
+            education, history, technology, finance, science, and culture. Each niche profile
+            includes an overview, visual workflow, potential beginner challenges, and starter video
+            topics to help you plan your content.
+          </p>
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Use the search box and filters to narrow your options by category, production style,
+            and difficulty. Think about the subjects you can research consistently and the visuals
+            you can realistically create. A niche explorer can support your planning, but it cannot
+            guarantee views, subscribers, or income.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            How to choose a faceless YouTube niche
+          </h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li>Browse the available niches and identify subjects that interest you.</li>
+            <li>Filter by category to explore a specific content area.</li>
+            <li>Compare production styles such as stock footage, screen recordings, and slides.</li>
+            <li>Check the difficulty and beginner pitfalls before selecting a topic.</li>
+            <li>Review the starter video topics and choose one idea to research further.</li>
+          </ol>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Popular faceless YouTube channel ideas
+          </h3>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Educational explainers can cover useful concepts and tutorials. Technology channels
+            can explain software, gadgets, and digital tools. History and mystery channels can
+            explore documented events and historical questions. Personal finance channels can
+            explain budgeting and general money concepts with careful research. Science channels
+            can make complex subjects easier to understand. Productivity channels can share
+            practical workflows and learning techniques.
+          </p>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            These are content directions, not guaranteed profitable niches. Research your audience,
+            check the competition, and create original, useful videos before committing to a topic.
+          </p>
+        </div>
+
+        <div className="space-y-3">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Frequently asked questions
+          </h3>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              What is a faceless YouTube niche?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              It is a channel topic that can be presented without showing the creator on camera.
+              Videos may use narration, screen recordings, animations, slides, or relevant footage.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              Is this niche explorer free?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Yes. You can browse and filter the listed niche profiles using this free tool without
+              creating an account.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              Which faceless YouTube niche is best for beginners?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              There is no single best niche for everyone. Consider your knowledge, research
+              ability, available production tools, and interest in making videos consistently.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              Can a faceless YouTube channel earn money?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Some faceless channels earn revenue, but monetization depends on YouTube policies,
+              audience interest, original content, eligibility, and other factors. No niche
+              guarantees earnings.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              What should I do after choosing a niche?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Research your first topic, verify facts, create an original script, and plan the
+              visuals. Start with a manageable video and improve your workflow as you learn.
+            </p>
+          </div>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Explore more free creator tools
+          </h3>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+            <a href="/tools/video-idea-generator" className="text-[#0E7490] hover:underline">
+              Video Idea Generator
+            </a>
+            <a href="/tools/youtube-title-generator" className="text-[#0E7490] hover:underline">
+              YouTube Title Generator
+            </a>
+            <a href="/tools/hook-generator" className="text-[#0E7490] hover:underline">
+              Hook Generator
+            </a>
+            <a href="/tools/video-outline-maker" className="text-[#0E7490] hover:underline">
+              Video Outline Maker
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
