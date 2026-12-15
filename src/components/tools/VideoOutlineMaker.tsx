@@ -72,7 +72,7 @@ export function VideoOutlineMaker({handoff, onHandoffToTool}: VideoOutlineMakerP
     .join('\n\n');
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
       <div className="space-y-2">
         <h2 className="font-display text-2xl font-bold text-[#0B1F3B]">Video Outline Maker</h2>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
@@ -217,9 +217,7 @@ export function VideoOutlineMaker({handoff, onHandoffToTool}: VideoOutlineMakerP
                     <span className="font-mono text-xs font-semibold text-[#0E7490] tabular-nums">
                       {section.timeRange}
                     </span>
-                    <span aria-hidden="true" className="text-slate-300">
-                      ·
-                    </span>
+                    <span aria-hidden="true" className="text-slate-300">·</span>
                     <h3 className="font-display text-base font-bold text-[#0B1F3B]">
                       {idx + 1}. {section.heading}
                     </h3>
@@ -250,6 +248,142 @@ export function VideoOutlineMaker({handoff, onHandoffToTool}: VideoOutlineMakerP
           </div>
         </div>
       )}
+
+      <section className="space-y-5 border-t border-slate-200 pt-7">
+        <div className="space-y-2">
+          <h2 className="font-display text-xl sm:text-2xl font-bold text-[#0B1F3B]">
+            Free AI Video Outline Maker
+          </h2>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Plan your next YouTube video with a structured outline. This free video outline maker
+            helps creators organize topics, narration prompts, timestamps and visual ideas before
+            starting video production. It is useful for faceless YouTube channels, tutorials,
+            educational videos and explainer content.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            How to Create a YouTube Video Outline
+          </h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li>Enter your video title or the topic you want to explain.</li>
+            <li>Choose a structure such as tutorial, listicle, documentary or explainer.</li>
+            <li>Select your target video duration.</li>
+            <li>Add important points that you want the video to cover.</li>
+            <li>Click Build Video Outline to create your structured plan.</li>
+            <li>Copy the complete outline or send the narration draft to the Word Counter.</li>
+          </ol>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            What Should a Good YouTube Video Outline Include?
+          </h3>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            A useful video outline normally includes an opening hook, an introduction, the main
+            discussion points, supporting examples, visual or B-roll suggestions and a conclusion.
+            A clear structure helps keep the video focused and makes recording and editing easier.
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-600 leading-relaxed">
+            <li>Opening hook that gives viewers a reason to keep watching.</li>
+            <li>Introduction that explains the topic and its value.</li>
+            <li>Main sections arranged in a logical order.</li>
+            <li>Visual suggestions that support the narration.</li>
+            <li>Conclusion with a useful takeaway or next step.</li>
+          </ul>
+        </div>
+
+        <div className="space-y-3">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Frequently Asked Questions
+          </h3>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              1. What is a YouTube video outline?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              A YouTube video outline is a structured plan of the sections and key points in a
+              video. It helps creators organize their narration and visuals before production.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              2. Is this video outline maker free?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Yes. You can use this tool to generate and copy video outlines without paying for
+              an outline-generation subscription.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              3. Can I create outlines for faceless YouTube videos?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Yes. You can plan faceless videos using narration prompts and visual or B-roll
+              suggestions without appearing on camera.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              4. Can I create outlines for short and long videos?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Yes. Choose a short video, a standard 5–8 minute video or a 10–15 minute deep dive
+              when creating your outline.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              5. Can I turn my video outline into a script?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              The outline provides narration prompts that you can expand into a complete script.
+              You can also send the narration draft directly to the Word Counter to review its
+              length.
+            </p>
+          </div>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            More Free Creator Tools
+          </h3>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#0E7490]">
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/video-idea-generator">
+                Free Video Idea Generator
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/niche-explorer">
+                Faceless YouTube Niche Explorer
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/youtube-title-generator">
+                YouTube Title Generator
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/hook-generator">
+                YouTube Hook Generator
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/word-counter">
+                Free Script Word Counter
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
     </div>
   );
 }
