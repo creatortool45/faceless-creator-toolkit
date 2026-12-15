@@ -53,7 +53,7 @@ export function DescriptionFormatter() {
   const overLimit = result.charCount > 5000;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div className="space-y-2">
           <h2 className="font-display text-2xl font-bold text-[#0B1F3B]">
@@ -225,6 +225,139 @@ export function DescriptionFormatter() {
           <ToolDisclaimer message="Descriptions help viewers navigate your video and cite sources clearly. YouTube's official limit is 5,000 characters." />
         </div>
       </div>
+
+      <section className="space-y-5 border-t border-slate-200 pt-7">
+        <div className="space-y-2">
+          <h2 className="font-display text-xl sm:text-2xl font-bold text-[#0B1F3B]">
+            Free YouTube Description Formatter
+          </h2>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Create a clean, organized YouTube video description with this free description
+            formatter. Add your video summary, timestamp chapters, useful links, call to action
+            and hashtags. The tool arranges your content into a readable format that viewers can
+            use to understand and navigate your video.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            How to Format a YouTube Video Description
+          </h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li>Write a short and accurate summary of your video.</li>
+            <li>Add timestamp chapters, starting with 00:00 when using chapters.</li>
+            <li>Include relevant source links, tools or resources.</li>
+            <li>Add a viewer prompt or call to action if it is useful.</li>
+            <li>Enter relevant hashtags and review the formatted output.</li>
+            <li>Copy the result and check all links and timestamps before publishing.</li>
+          </ol>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            What to Include in a YouTube Description
+          </h3>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-600 leading-relaxed">
+            <li>A clear opening summary that explains the video's value.</li>
+            <li>Accurate chapters that help viewers find specific sections.</li>
+            <li>Relevant links to sources, tools and resources mentioned in the video.</li>
+            <li>A natural call to action when it helps the audience.</li>
+            <li>A small number of relevant hashtags.</li>
+          </ul>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Keep descriptions useful and accurate. Do not add unrelated keywords or misleading
+            links just to attract clicks.
+          </p>
+        </div>
+
+        <div className="space-y-3">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            Frequently Asked Questions
+          </h3>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              1. What does a YouTube description formatter do?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              It organizes your summary, chapters, links, call to action and hashtags into a
+              structured description that is easier to review and publish.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              2. Is this YouTube description formatter free?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Yes. You can format and copy your description with this free online tool.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              3. What is the YouTube description character limit?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              YouTube descriptions have a 5,000-character limit. This tool displays a character
+              count to help you review the length of your formatted text.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              4. How do YouTube timestamp chapters work?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Chapters use timestamps followed by section titles. Start with 00:00 and check that
+              the timestamps match the actual video sections before publishing.
+            </p>
+          </div>
+
+          <div className="space-y-1">
+            <h4 className="font-semibold text-sm text-[#0B1F3B]">
+              5. Should I add hashtags to every YouTube description?
+            </h4>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Add only relevant hashtags when they help describe your video. Avoid unrelated or
+              excessive hashtags.
+            </p>
+          </div>
+        </div>
+
+        <div className="space-y-2">
+          <h3 className="font-display text-lg font-bold text-[#0B1F3B]">
+            More Free Creator Tools
+          </h3>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#0E7490]">
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/video-idea-generator">
+                Free Video Idea Generator
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/youtube-title-generator">
+                YouTube Title Generator
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/hook-generator">
+                YouTube Hook Generator
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/video-outline-maker">
+                Video Outline Maker
+              </a>
+            </li>
+            <li>
+              <a className="underline hover:text-[#0B1F3B]" href="/tools/word-counter">
+                Free Script Word Counter
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
     </div>
   );
 }
